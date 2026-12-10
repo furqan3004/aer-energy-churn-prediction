@@ -1,6 +1,6 @@
 # Predicting Customer Churn in the Australian Electricity Market
 
-**Author:** Furqan Ur Rehman · Master of Data Science, Deakin University · [LinkedIn](https://www.linkedin.com/in/furqan-ur-rehman) · [GitHub](https://github.com/furqan3004)
+**Author:** Furqan Ur Rehman Mohammed · Master of Data Science, Deakin University · [LinkedIn](https://www.linkedin.com/in/furqan-ur-rehman) · [GitHub](https://github.com/furqan3004)
 **Tools:** Python · pandas · matplotlib · scikit-learn · XGBoost · Google Colab
 
 ---
@@ -125,7 +125,7 @@ This project answers that in two parts:
 
 ## Contact
 
-**Furqan Ur Rehman**
+**Furqan Ur Rehman Mohammed**
 
 - LinkedIn: [linkedin.com/in/furqan-ur-rehman](https://www.linkedin.com/in/furqan-ur-rehman)
 - GitHub: [furqan3004](https://github.com/furqan3004)
